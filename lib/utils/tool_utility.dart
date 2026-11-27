@@ -14,7 +14,7 @@ class FontFamily {
 }
 
 class ToolUtility {
-  static const String appName = '24Travelling';
+  static const String appName = 'CM-Travel';
 
   static String yyyyMMddDash = 'yyyy-MM-dd';
   static String ddMMyyyy = 'dd/MM/yyyy';

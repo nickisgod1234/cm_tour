@@ -148,7 +148,7 @@ class PushNotificationService {
       const AndroidNotificationChannel(
         _channelId,
         'ทั่วไป',
-        description: 'การแจ้งเตือนของ 24Travelling',
+        description: 'การแจ้งเตือนของ CM-Travel',
         importance: Importance.max,
       ),
     );
@@ -163,7 +163,7 @@ class PushNotificationService {
       android: AndroidNotificationDetails(
         _channelId,
         'ทั่วไป',
-        channelDescription: 'การแจ้งเตือนของ 24Travelling',
+        channelDescription: 'การแจ้งเตือนของ CM-Travel',
         importance: Importance.max,
         priority: Priority.high,
         icon: _notifyIcon,
