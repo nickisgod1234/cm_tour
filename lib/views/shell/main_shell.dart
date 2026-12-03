@@ -1,12 +1,12 @@
-import 'package:cm_tour/state/app_controller.dart';
-import 'package:cm_tour/utils/tool_utility.dart';
-import 'package:cm_tour/views/cart/cart_page.dart';
-import 'package:cm_tour/views/create/create_video_page.dart';
-import 'package:cm_tour/views/feed/video_feed_page.dart';
-import 'package:cm_tour/views/profile/profile_page.dart';
-import 'package:cm_tour/views/shop/shop_page.dart';
-import 'package:cm_tour/widgets/app_bottom_bar.dart';
-import 'package:cm_tour/widgets/login_required_dialog.dart';
+import 'package:cm_travel/state/app_controller.dart';
+import 'package:cm_travel/utils/tool_utility.dart';
+import 'package:cm_travel/views/cart/cart_page.dart';
+import 'package:cm_travel/views/create/create_video_page.dart';
+import 'package:cm_travel/views/feed/video_feed_page.dart';
+import 'package:cm_travel/views/profile/profile_page.dart';
+import 'package:cm_travel/views/shop/shop_page.dart';
+import 'package:cm_travel/widgets/app_bottom_bar.dart';
+import 'package:cm_travel/widgets/login_required_dialog.dart';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 

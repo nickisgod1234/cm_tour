@@ -1,6 +1,6 @@
-import 'package:cm_tour/models/catalog.dart';
-import 'package:cm_tour/state/app_controller.dart';
-import 'package:cm_tour/utils/tool_utility.dart';
+import 'package:cm_travel/models/catalog.dart';
+import 'package:cm_travel/state/app_controller.dart';
+import 'package:cm_travel/utils/tool_utility.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:provider/provider.dart';

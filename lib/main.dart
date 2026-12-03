@@ -1,9 +1,9 @@
 import 'package:bot_toast/bot_toast.dart';
-import 'package:cm_tour/services/push_notification_service.dart';
-import 'package:cm_tour/state/app_controller.dart';
-import 'package:cm_tour/utils/tool_utility.dart';
-import 'package:cm_tour/views/profile/notification_page.dart';
-import 'package:cm_tour/views/shell/main_shell.dart';
+import 'package:cm_travel/services/push_notification_service.dart';
+import 'package:cm_travel/state/app_controller.dart';
+import 'package:cm_travel/utils/tool_utility.dart';
+import 'package:cm_travel/views/profile/notification_page.dart';
+import 'package:cm_travel/views/shell/main_shell.dart';
 import 'package:firebase_core/firebase_core.dart';
 import 'package:firebase_messaging/firebase_messaging.dart';
 import 'package:flutter/material.dart';

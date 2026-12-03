@@ -1,9 +1,9 @@
 import 'dart:async';
 
-import 'package:cm_tour/config/config_prod.dart';
-import 'package:cm_tour/services/auth_service.dart';
-import 'package:cm_tour/state/app_controller.dart';
-import 'package:cm_tour/utils/tool_utility.dart';
+import 'package:cm_travel/config/config_prod.dart';
+import 'package:cm_travel/services/auth_service.dart';
+import 'package:cm_travel/state/app_controller.dart';
+import 'package:cm_travel/utils/tool_utility.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:provider/provider.dart';

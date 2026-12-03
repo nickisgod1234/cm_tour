@@ -1,5 +1,5 @@
-import 'package:cm_tour/services/notification_inbox.dart';
-import 'package:cm_tour/utils/tool_utility.dart';
+import 'package:cm_travel/services/notification_inbox.dart';
+import 'package:cm_travel/utils/tool_utility.dart';
 import 'package:firebase_core/firebase_core.dart';
 import 'package:firebase_messaging/firebase_messaging.dart';
 import 'package:flutter/foundation.dart';

@@ -1,4 +1,4 @@
-import 'package:cm_tour/utils/tool_utility.dart';
+import 'package:cm_travel/utils/tool_utility.dart';
 import 'package:flutter/material.dart';
 
 class ContactPage extends StatefulWidget {

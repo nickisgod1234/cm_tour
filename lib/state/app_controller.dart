@@ -1,5 +1,5 @@
-import 'package:cm_tour/models/catalog.dart';
-import 'package:cm_tour/services/push_notification_service.dart';
+import 'package:cm_travel/models/catalog.dart';
+import 'package:cm_travel/services/push_notification_service.dart';
 import 'package:flutter/material.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 

@@ -1,5 +1,5 @@
-import 'package:cm_tour/utils/tool_utility.dart';
-import 'package:cm_tour/views/auth/login_page.dart';
+import 'package:cm_travel/utils/tool_utility.dart';
+import 'package:cm_travel/views/auth/login_page.dart';
 import 'package:flutter/material.dart';
 
 Future<bool> showLoginRequiredDialog(BuildContext context) async {

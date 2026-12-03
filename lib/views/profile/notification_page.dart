@@ -1,5 +1,5 @@
-import 'package:cm_tour/services/notification_inbox.dart';
-import 'package:cm_tour/utils/tool_utility.dart';
+import 'package:cm_travel/services/notification_inbox.dart';
+import 'package:cm_travel/utils/tool_utility.dart';
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
 

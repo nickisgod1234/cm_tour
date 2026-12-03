@@ -1,6 +1,6 @@
 {
-    "name": "cm_tour",
-    "short_name": "cm_tour",
+    "name": "CM-Travel",
+    "short_name": "CM-Travel",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",

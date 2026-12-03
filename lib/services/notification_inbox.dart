@@ -1,4 +1,4 @@
-import 'package:cm_tour/models/catalog.dart';
+import 'package:cm_travel/models/catalog.dart';
 import 'package:flutter/foundation.dart';
 
 class NotificationInbox extends ChangeNotifier {

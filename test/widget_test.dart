@@ -1,4 +1,4 @@
-import 'package:cm_tour/widgets/app_bottom_bar.dart';
+import 'package:cm_travel/widgets/app_bottom_bar.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 
